@@ -1,0 +1,2 @@
+alpha,coverage_garanti,coverage_empirique,top1_accuracy,taille_moyenne,temperature_T,Qhat,taille_1,taille_2,taille_3,coverage_Aircrafts,coverage_Cars,coverage_Ships
+0.1000,0.9000,0.9483,0.8871,1.2116,0.9487,0.8862,1870,449,20,0.9758,0.9277,0.9834

@@ -1,0 +1,6 @@
+Classe,Precision,Recall,F1-score,Support
+Aircrafts,0.8503,0.9636,0.9034,165
+Cars,0.9886,0.8541,0.9164,1631
+Ships,0.7039,0.9632,0.8134,543
+Macro avg,0.8476,0.9270,0.8777,2339
+Weighted avg,0.9128,0.8871,0.8916,2339
